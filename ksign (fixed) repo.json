@@ -1,0 +1,38 @@
+
+{
+  "name": "Ksign (Fixed)",
+  "identifier": "nya.asami.ksign-fixed-repo",
+  "subtitle": "A source for Ksign (Fixed)",
+  "description": "This is an AltStore source for Ksign (Fixed).",
+  "iconURL": "https://ia600108.us.archive.org/19/items/ksign-fixed/Ksign.png",
+  "website": "https://github.com/Nyasami/Ksign",
+  "tintColor": "3c94fc",
+  "apps": [
+    {
+      "name": "Ksign (Fixed)",
+      "bundleIdentifier": "nya.asami.ksign",
+      "developerName": "Nagata Asami",
+      "iconURL": "https://ia600108.us.archive.org/19/items/ksign-fixed/Ksign.png",
+      "localizedDescription": "Yet another codesigning app, have you ever wondered what if Feather and Esign had a child? Welcome to Ksign! This fixed version resolves the installation issue where installations get stuck on “Ready”.",
+      "subtitle": "The \"cleaner\" Esign app. (Fixed)",
+      "tintColor": "3c94fc",
+      "category": "utilities",
+      "versions": [
+        {
+          "downloadURL": "https://archive.org/download/ksign-fixed/Ksign.ipa",
+          "size": 15500000,
+          "version": "1.6",
+          "buildVersion": "1",
+          "date": "2026-12-25T00:00:00Z",
+          "localizedDescription": "Fixed the installation issue (stuck on “Ready”).",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {},
+      "version": "1.6",
+      "versionDate": "2026-12-25T00:00:00Z",
+      "size": 15500000,
+      "downloadURL": "https://archive.org/download/ksign-fixed/Ksign.ipa"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+
+{
+  "name": "rooootware",
+  "identifier": "com.rooootdev.rooootware.repo",
+  "iconURL": "https://i.ibb.co/CsvwjD0q/rooootware.png",
+  "website": "https://github.com/rooootdev",
+  "tintColor": "#4185A9",
+  "featuredApps": [
+    "com.roooot.lara",
+    "com.roooot.blobswap",
+    "com.roooot.mondapp",
+    "com.baconmania.jessi"
+  ],
+  "apps": [
+    {
+      "name": "lara",
+      "bundleIdentifier": "com.roooot.lara",
+      "developerName": "rooootdev & lara team",
+      "subtitle": "This is the regular release build for lara.",
+      "localizedDescription": "lara is a customization toolbox that utilizes DarkSword. Supports iOS 16.0 - iOS 18.7.1 & iOS 26.0.x, excluding M5 and A19.\nFor more information, check out our GitHub! https://github.com/rooootdev/lara. Join the Discord if you need any help! https://discord.gg/gw8PcRF3Jr.",
+      "iconURL": "https://raw.githubusercontent.com/rooootdev/lara/refs/heads/main/lara.png",
+      "tintColor": "#5CA399",
+      "versions": [
+        {
+          "version": "0.1",
+          "date": "2026-05-01",
+          "size": 3450675,
+          "downloadURL": "https://github.com/rooootdev/lara/releases/download/0.1/lara_v0.1.ipa",
+          "localizedDescription": "",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {}
+    },
+    {
+      "name": "lara (nightly)",
+      "bundleIdentifier": "com.roooot.lara",
+      "developerName": "rooootdev & lara team",
+      "subtitle": "This is the nightly testing build for lara.",
+      "localizedDescription": "This is the nightly testing build for lara. Only use this if you're interested in new features and do not care about stability. lara is a customization toolbox that utilizes DarkSword. Supports iOS 16.0 - iOS 18.7.1 & iOS 26.0.x, excluding M5 and A19.\n\nFor more information, check out our GitHub! https://github.com/rooootdev/lara. Join the Discord if you'd like to report any bugs! https://discord.gg/gw8PcRF3Jr.",
+      "iconURL": "https://raw.githubusercontent.com/rooootdev/lara/refs/heads/main/lara.png",
+      "tintColor": "#5CA399",
+      "versions": [
+        {
+          "version": "0.2",
+          "date": "2026-05-05",
+          "size": 3450675,
+          "downloadURL": "https://github.com/rooootdev/lara/releases/download/nightly/lara.ipa",
+          "localizedDescription": "",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {}
+    },
+    {
+      "name": "blobSwap",
+      "bundleIdentifier": "com.roooot.blobswap",
+      "developerName": "rooootdev",
+      "subtitle": "iOS 17.0–27.3 sandbox escape!",
+      "localizedDescription": "",
+      "iconURL": "https://i.ibb.co/p6vFctzH/blobswap.png",
+      "versions": [
+        {
+          "version": "build ec8b6ad",
+          "date": "2026-12-13",
+          "size": 2970000,
+          "downloadURL": "https://github.com/rooootdev/blobswap/releases/download/commit-ec8b6ad71cbc9d7e763a17eda58a9b0e1957e73f/blobswap.ipa",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {}
+    },
+    {
+      "name": "mond",
+      "bundleIdentifier": "com.roooot.mondapp",
+      "developerName": "rooootdev",
+      "subtitle": "Edit MobileGestalt on iOS 26.0 - 26.7.2 / 27.2!",
+      "localizedDescription": "Some of the tweaks have the potential to brick your device!\nUse at your own risk.",
+      "iconURL": "https://raw.githubusercontent.com/rooootdev/mond/main/mond.png",
+      "versions": [
+        {
+          "version": "3.1",
+          "date": "2026-11-11",
+          "size": 3260000,
+          "downloadURL": "https://github.com/rooootdev/mond/releases/download/3_1/mond.ipa",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {}
+    },
+    {
+      "name": "JESSI",
+      "bundleIdentifier": "com.baconmania.jessi",
+      "developerName": "BaconMania",
+      "subtitle": "Run Minecraft servers natively on iOS!",
+      "localizedDescription": "JESSI allows you to host a Minecraft server for you and your friends natively on your iPhone or iPad. It works both jailed and jailbroken, only requiring JIT!",
+      "iconURL": "https://raw.githubusercontent.com/Baconium/JESSI/main/gay.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.2",
+          "date": "2026-12-24",
+          "size": 25403222,
+          "downloadURL": "https://github.com/Baconium/JESSI/releases/download/1.2/JESSI.ipa",
+          "minOSVersion": "14.0",
+          "buildVersion": "1"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "JESSI Nightly",
+      "bundleIdentifier": "com.baconmania.jessi",
+      "developerName": "BaconMania",
+      "subtitle": "Nightly builds of JESSI, straight from main",
+      "localizedDescription": "JESSI allows you to host a Minecraft server for you and your friends natively on your iPhone or iPad. It works both jailed and jailbroken, only requiring JIT!",
+      "iconURL": "https://raw.githubusercontent.com/Baconium/JESSI/main/gay.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.2",
+          "date": "2026-12-24",
+          "size": 25380144,
+          "downloadURL": "https://github.com/Baconium/JESSI/releases/download/super-beta/JESSI.ipa",
+          "minOSVersion": "14.0",
+          "buildVersion": "65"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
